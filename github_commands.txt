@@ -1,0 +1,46 @@
+# GitHub commands for this project
+
+# Check current Git identity
+git config --global user.name
+git config --global user.email
+
+# Set local Git identity for this repo
+git config user.name "tharuns1322-techi"
+git config user.email "tharuns1322-techi@users.noreply.github.com"
+
+# Check remote
+git remote -v
+
+# Add or update remote
+git remote add origin https://github.com/tharuns1322-techi/Student_API_DEMO.git
+git remote set-url origin https://github.com/tharuns1322-techi/Student_API_DEMO.git
+
+# Create a branch
+git checkout -b feature/my-change
+
+# Check status
+git status
+
+# Stage changes
+git add .
+
+# Commit changes
+git commit -m "Your commit message"
+
+# Push to GitHub
+git push -u origin main
+
+# If pushing to another branch
+git push -u origin feature/my-change
+
+# Pull latest changes
+git pull origin main
+
+# View history
+git log --oneline --decorate --graph
+
+# Clone the repo
+git clone https://github.com/tharuns1322-techi/Student_API_DEMO.git
+
+# Clear cached Windows GitHub credentials if push keeps failing
+cmdkey /delete:git:https://github.com
